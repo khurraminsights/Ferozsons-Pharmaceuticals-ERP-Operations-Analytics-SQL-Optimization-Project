@@ -1,9 +1,16 @@
+# Ferozsons · ERP operations and SQL performance
 
-# Ferozsons Pharmaceuticals: ERP Data Infrastructure & Operational Analytics
+This portfolio exercise examines operational reporting in a pharmaceutical ERP model. Review the SQL alongside the report and check that any query changes preserve row counts and totals before comparing execution time.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [FerozsonsPharmaceuticals;.sql](./FerozsonsPharmaceuticals%3B.sql)
+- [Ferozsons Pharmaceuticals Analysis.pdf](./Ferozsons%20Pharmaceuticals%20Analysis.pdf)
 
 <img width="1983" height="793" alt="ferozsons-banner png" src="https://github.com/user-attachments/assets/f91de5a1-0ffb-4e9b-8d53-10bc4437f3a0" />
 
-# Pharmaceutical ERP Operations & SQL Analytics
 
 ### Database Design | Inventory Management | Financial Controls | Procurement Intelligence
 
@@ -154,7 +161,7 @@ Connect orders, customers, payments, suppliers, and departments to support repor
 
 ---
 
-# Technical Implementation
+## Technical Implementation
 
 ## 01 — Inventory Automation Using SQL Triggers
 
@@ -481,37 +488,6 @@ A future Power BI implementation could include:
 - Orders by status
 - Department-level order volumes
 - Pending deliveries
-
----
-
-## Repository Structure
-
-The project may be organized using the following structure as additional artifacts become available.
-
-```text
-ferozsons-erp-analytics/
-|
-|-- README.md
-|-- ferozsons-banner.png
-|
-|-- database/
-|   |-- schema.sql
-|   |-- constraints.sql
-|
-|-- sql/
-|   |-- inventory_automation.sql
-|   |-- financial_exceptions.sql
-|   |-- supplier_performance.sql
-|   |-- operational_reporting.sql
-|
-|-- documentation/
-|   |-- data_dictionary.md
-|   |-- business_requirements.md
-|
-|-- screenshots/
-```
-
-*Suggested organization only; the diagram does not assert that all these files currently exist in the repository.*
 
 ---
 
